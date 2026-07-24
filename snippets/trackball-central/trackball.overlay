@@ -19,6 +19,8 @@
 // ペリフェラル（split経由）のリスナーを有効化
 &peripheral_listener {
     status = "okay";
+    // Auto Mouse Layer: enable layer 5 for 800 ms after trackball movement.
+    input-processors = <&zip_temp_layer 5 800>;
 };
 
 // セントラルのリスナーを有効化し、deviceを紐付け
@@ -26,10 +28,12 @@
     status = "okay";
     device = <&trackball_central>;
     input-processors = 
+        <&zip_temp_layer 5 800>,
         <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>;
 
     scroller {
-        layers = <2>;
+        // SCROLL is the seventh keymap layer (zero-based index 6).
+        layers = <6>;
         input-processors = 
             <&zip_xy_to_scroll_mapper>,
             <&zip_scroll_scaler 1 16>;

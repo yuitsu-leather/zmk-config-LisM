@@ -17,6 +17,16 @@
 
 
 / {
+    combos {
+        compatible = "zmk,combos";
+
+        wireless {
+            // Press the two LANG mod-taps together to access the wireless layer.
+            bindings = <&mo 7>;
+            key-positions = <36 35>;
+        };
+    };
+
     macros {
         emoji: emoji_macro {
             compatible = "zmk,behavior-macro";
