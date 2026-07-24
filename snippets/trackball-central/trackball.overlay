@@ -39,3 +39,15 @@
             <&zip_scroll_scaler 1 16>;
     };
 };
+
+&zip_temp_layer
+{
+    require-prior-idle-ms = <200>;
+    excluded-positions = <
+        16 // J
+        17 // K
+        18 // ;
+        30 // Ctrl
+        31 // LShift
+        >;
+};
