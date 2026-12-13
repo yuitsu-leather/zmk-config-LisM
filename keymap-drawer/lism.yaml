@@ -15,7 +15,7 @@ layers:
   - I
   - A
   - O
-  - MOUSE
+  - $$mdi:apple-keyboard-option$$
   - K
   - T
   - N
@@ -260,7 +260,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - $$mdi:mouse-left-click-outline$$
   - $$mdi:mouse-scroll-wheel$$
